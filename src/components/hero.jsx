@@ -11,7 +11,7 @@ export default function Hero() {
         <img src="/partials/hero.jpg" alt="hero" />
       </div>
       <div className="hero-content">
-        <h1>This is your space to Explore Biocon and Interact with our Team</h1>
+        <h1>This is your space to Explore and Interact with our Team</h1>
         <div className="hero-buttons mt-3">
           <button className="btn btn-outline-primary me-2">Let's talk</button>
           <button className="btn btn-outline-primary"><i className="fa-solid fa-play" /> Watch Demo</button>
