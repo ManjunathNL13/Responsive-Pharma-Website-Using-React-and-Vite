@@ -1,0 +1,193 @@
+/* Basic layout reset */
+body {
+  font-family: "Arial", sans-serif;
+  background: #fff;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+/* NAV */
+.navbar-brand {
+  height: 80px;
+  width: 240px;
+  object-fit: contain;
+}
+#nav {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Apps menu button */
+.apps-menu-btn {
+  width: 40px;
+  height: 40px;
+  border: 2px solid rgba(3, 23, 88, 0.3);
+  border-radius: 8px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+.apps-menu-btn:hover {
+  background: rgba(3, 23, 88, 0.05);
+}
+
+/* Apps Dropdown */
+.apps-dropdown {
+  position: absolute;
+  top: 58px;
+  right: 0;
+  transform: translateX(-8px);
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  padding: 16px;
+  width: 420px;
+  z-index: 9999;
+}
+.apps-dropdown-header {
+  font-weight: 700;
+  color: rgba(3, 23, 88, 0.9);
+  margin-bottom: 12px;
+  border-bottom: 2px solid #e3f2fd;
+  padding-bottom: 8px;
+}
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.app-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #e0e0e0;
+}
+.app-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  margin-bottom: 6px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 28px 16px;
+  max-width: 1200px;
+  margin: 18px auto;
+}
+.hero-photo img {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.hero-content h1 {
+  font-size: 1.6rem;
+  color: #13264b;
+}
+.hero-buttons .btn {
+  border-radius: 8px;
+}
+
+/* PROJECT / CARDS */
+.project-section {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+.card-list {
+  display: flex;
+  flex-direction: column;
+  min-width: 12rem;
+}
+.card-item {
+  cursor: pointer;
+  transition: transform 0.18s, box-shadow 0.18s;
+}
+.card-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Card detail */
+.card-detail .card {
+  width: 100%;
+}
+.card-detail .card-img-top {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Integration grid (used in other components) */
+.integration-holder {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 10px;
+}
+.integration-card {
+  display: block;
+  text-decoration: none;
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid rgb(0, 166, 255);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.integration-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+.integration-icon {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  display: block;
+  margin: 6px auto;
+}
+
+/* Footer */
+.footer {
+  background: #e1f4ff;
+  margin-top: 30px;
+  color: #000;
+}
+.footer h5 { color: #0f0f0f; }
+.footer p, .footer a { color: #7e7e7e; text-decoration: none; }
+
+/* Back/Exit nav buttons */
+.nav-action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+.nav-btn.exit-btn { background-color: #f44336; }
+
+/* Responsive */
+@media (max-width: 992px) {
+  .hero { flex-direction: column; }
+  .apps-dropdown { width: 92vw; left: 4vw; transform: none; right: auto; }
+  .project-section { flex-direction: column; }
+}
